@@ -1,0 +1,209 @@
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* ============================================
+   TYPOGRAPHY - FONT FACES
+   ============================================ */
+
+/* Manrope Font Family */
+@font-face {
+  font-family: "Manrope-Regular";
+  font-weight: 400;
+  src: local("Manrope-Regular");
+}
+
+@font-face {
+  font-family: "Manrope-Medium";
+  font-weight: 500;
+  src: local("Manrope-Medium");
+}
+
+@font-face {
+  font-family: "Manrope-SemiBold";
+  font-weight: 600;
+  src: local("Manrope-SemiBold");
+}
+
+/* Playfair Display Font Family */
+@font-face {
+  font-family: "Playfair Display-Regular";
+  font-weight: 400;
+  src: local("Playfair Display-Regular");
+}
+
+@font-face {
+  font-family: "Playfair Display-SemiBold";
+  font-weight: 600;
+  src: local("Playfair Display-SemiBold");
+}
+
+@font-face {
+  font-family: "Playfair Display-Bold";
+  font-weight: 700;
+  src: local("Playfair Display-Bold");
+}
+
+@font-face {
+  font-family: "Playfair Display-BoldItalic";
+  font-weight: 700;
+  font-style: italic;
+  src: local("Playfair Display-BoldItalic");
+}
+
+/* Alternative Font Families */
+@font-face {
+  font-family: "Manuale-Bold";
+  font-weight: 700;
+  src: local("Manuale-Bold");
+}
+
+@font-face {
+  font-family: "Manuale-Medium";
+  font-weight: 500;
+  src: local("Manuale-Medium");
+}
+
+@font-face {
+  font-family: "Manjari-Regular";
+  font-weight: 400;
+  src: local("Manjari-Regular");
+}
+
+@font-face {
+  font-family: "Manjari-Bold";
+  font-weight: 700;
+  src: local("Manjari-Bold");
+}
+
+/* ============================================
+   LINK & FOCUS STYLES
+   ============================================ */
+
+a {
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline-offset: 2px;
+}
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manrope-Medium", "weight": "500", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manrope-Medium";
+  src: local("Manrope-Medium");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Playfair Display-Bold";
+  src: local("Playfair Display-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manrope-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manrope-Regular";
+  src: local("Manrope-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manrope-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manrope-SemiBold";
+  src: local("Manrope-SemiBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Playfair Display-SemiBold";
+  src: local("Playfair Display-SemiBold");
+}
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manjari-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manjari-Regular";
+  src: local("Manjari-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Playfair Display-SemiBold";
+  src: local("Playfair Display-SemiBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manjari-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manjari-Bold";
+  src: local("Manjari-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Marko One-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Marko One-Regular";
+  src: local("Marko One-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manuale-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manuale-Bold";
+  src: local("Manuale-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Manrope-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Manrope-Regular";
+  src: local("Manrope-Regular");
+}

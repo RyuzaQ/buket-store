@@ -1,0 +1,1323 @@
+.beranda-petals-bloom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background: #131313;
+}
+
+.beranda-petals-bloom .div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .main-content {
+  display: flex;
+  flex-direction: column;
+  width: 1280px;
+  align-items: center;
+  gap: 96px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .hero-section {
+  display: flex;
+  height: 2562px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.beranda-petals-bloom .container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  align-items: flex-start;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.beranda-petals-bloom .luxury-bouquet {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  width: 100%;
+  flex-grow: 1;
+  background: url("/asset/Luxury Bouquet.png") center/cover no-repeat;
+}
+
+.beranda-petals-bloom .gradient {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(19, 19, 19, 0) 0%,
+    rgba(19, 19, 19, 0.8) 70%,
+    rgba(19, 19, 19, 1) 100%
+  );
+}
+
+.beranda-petals-bloom .icon-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 0;
+  align-items: flex-start;
+  position: absolute;
+  left: 49.06%;
+  bottom: 40px;
+  opacity: 0.5;
+}
+
+.beranda-petals-bloom .icon {
+  position: relative;
+  width: 12px;
+  height: 13.4px;
+}
+
+.beranda-petals-bloom .container-wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 1280px;
+  align-items: flex-start;
+  padding: 0px 64px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.beranda-petals-bloom .container-2 {
+  display: flex;
+  flex-direction: column;
+  max-width: 672px;
+  width: 672px;
+  align-items: flex-start;
+  gap: 23.3px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .overlay-border {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 6px 16px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ab178b40;
+  border-radius: 9999px;
+  border: 1px solid;
+  border-color: #bdce8933;
+}
+
+.beranda-petals-bloom .lavendora-FLORISTRY {
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #FFDBCA;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  line-height: 24px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.beranda-petals-bloom .heading {
+  align-items: flex-start;
+  padding: 0.7px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .bahasa-bunga-yang {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Playfair Display-Bold", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 56px;
+  letter-spacing: -1.12px;
+  line-height: 70px;
+}
+
+.beranda-petals-bloom .text-wrapper {
+  font-weight: 700;
+  color: #e5e2e1;
+  letter-spacing: -0.63px;
+}
+
+.beranda-petals-bloom .span {
+  font-family: "Playfair Display-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #ab178b;
+  letter-spacing: -0.63px;
+}
+
+.beranda-petals-bloom .div-wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 512px;
+  width: 512px;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text {
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 29.2px;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .container-3 {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16.7px 0px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .button {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 17px 32px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ab178b;
+  border-radius: 12px;
+}
+
+.beranda-petals-bloom .text-wrapper-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #e5e2e1;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.beranda-petals-bloom .button-2 {
+  all: unset;
+  box-sizing: border-box;
+  flex-direction: column;
+  padding: 16px 32px;
+  border-radius: 12px;
+  border: 1px solid;
+  border-color: #ab178b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #ab178b;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .shop-description {
+  position: relative;
+  width: 1152px;
+  height: 729px;
+}
+
+.beranda-petals-bloom .large-text-card {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 490px);
+  height: 503px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 48px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #201f1f;
+  border-radius: 24px;
+  border: 1px solid;
+  border-color: #50443e1a;
+}
+
+.beranda-petals-bloom .text-wrapper-3 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Playfair Display-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ab178b;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: 40px;
+}
+
+.beranda-petals-bloom .margin {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px 0px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .di-petals-bloom-kami {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.beranda-petals-bloom .horizontal-border {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  padding: 32px 0px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-color: #50443e33;
+}
+
+.beranda-petals-bloom .container-4 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-3 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.beranda-petals-bloom .text-4 {
+  display: flex;
+  align-items: center;
+  margin-top: -1px;
+  font-family: "Manrope-Medium", Helvetica;
+  font-weight: 500;
+  color: #d4c3bb;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  line-height: 16px;
+  white-space: nowrap;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .small-feature-cards {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 784px);
+  height: 192px;
+  align-items: center;
+  gap: 8px;
+  padding: 32px;
+  position: absolute;
+  top: 527px;
+  left: 0;
+  background-color: #1c1b1b;
+  border-radius: 24px;
+  border: 1px solid;
+  border-color: #50443e1a;
+}
+
+.beranda-petals-bloom .img-wrapper {
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .img {
+  position: relative;
+  width: 30px;
+  height: 30px;
+}
+
+.beranda-petals-bloom .heading-2 {
+  align-items: center;
+  padding: 8px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .container-5 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  margin-bottom: -23px;
+}
+
+.beranda-petals-bloom .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 186px;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.beranda-petals-bloom .background-border {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 784px);
+  height: 192px;
+  align-items: center;
+  gap: 8px;
+  padding: 32px;
+  position: absolute;
+  top: 527px;
+  left: 392px;
+  background-color: #1c1b1b;
+  border-radius: 24px;
+  border: 1px solid;
+  border-color: #50443e1a;
+}
+
+.beranda-petals-bloom .ri-e-bike-line {
+  position: relative;
+  width: 24px;
+  height: 24px;
+}
+
+.beranda-petals-bloom .container-6 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  margin-bottom: -17px;
+}
+
+.beranda-petals-bloom .text-wrapper-4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 296px;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.beranda-petals-bloom .background-border-2 {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 784px);
+  height: 192px;
+  align-items: center;
+  gap: 8px;
+  padding: 32px;
+  position: absolute;
+  top: 527px;
+  left: 784px;
+  background-color: #1c1b1b;
+  border-radius: 24px;
+  border: 1px solid;
+  border-color: #50443e1a;
+}
+
+.beranda-petals-bloom .icon-2 {
+  position: relative;
+  width: 27px;
+  height: 30px;
+}
+
+.beranda-petals-bloom .container-7 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-5 {
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .decorative-visual {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 686px);
+  height: 503px;
+  align-items: flex-start;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 686px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.beranda-petals-bloom .ri-e-bike-line-2 {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  margin-top: -12px;
+}
+
+.beranda-petals-bloom .floral-arrangement {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 503px;
+  background-image: url(/asset/Floral Arrangement.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.beranda-petals-bloom .gradient-2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(19, 19, 19, 0.8) 0%,
+    rgba(19, 19, 19, 0) 100%
+  );
+}
+
+.beranda-petals-bloom .container-8 {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 64px);
+  align-items: flex-start;
+  gap: 8px;
+  position: absolute;
+  left: 32px;
+  bottom: 32px;
+}
+
+.beranda-petals-bloom .container-9 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .horizontal-divider {
+  position: relative;
+  width: 48px;
+  height: 1px;
+  background-color: #fac9b0;
+}
+
+.beranda-petals-bloom .container-10 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-6 {
+  display: flex;
+  align-items: center;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #fac9b0;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  line-height: 24px;
+  white-space: nowrap;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .text-wrapper-5 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: #e5e2e1;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 32px;
+}
+
+.beranda-petals-bloom .CTA-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 96px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #0e0e0e;
+}
+
+.beranda-petals-bloom .container-11 {
+  display: flex;
+  flex-direction: column;
+  max-width: 1280px;
+  align-items: center;
+  gap: 32px;
+  padding: 0px 64px;
+  position: relative;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .frame-wrapper {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 128px;
+}
+
+.beranda-petals-bloom .frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: relative;
+  top: -10px;
+  left: 334px;
+}
+
+.beranda-petals-bloom .siap-mengirimkan {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 56px;
+  text-align: center;
+  letter-spacing: -1.12px;
+  line-height: 64px;
+}
+
+.beranda-petals-bloom .text-wrapper-6 {
+  color: #e5e2e1;
+  letter-spacing: -0.63px;
+}
+
+.beranda-petals-bloom .text-wrapper-7 {
+  color: #ab178b;
+  letter-spacing: -0.63px;
+}
+
+.beranda-petals-bloom .button-3 {
+  all: unset;
+  box-sizing: border-box;
+  padding: 20px 48px;
+  background-color: #ab178bcc;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .button-shadow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #ffffff01;
+  border-radius: 9999px;
+  box-shadow:
+    0px 4px 6px -4px #0000001a,
+    0px 10px 15px -3px #0000001a;
+}
+
+.beranda-petals-bloom .footer {
+  display: flex;
+  flex-direction: column;
+  width: 1280px;
+  align-items: flex-start;
+  padding: 48px 0px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #0e0e0e;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-right-style: none;
+  border-bottom-style: none;
+  border-left-style: none;
+  border-color: #50443e1a;
+}
+
+.beranda-petals-bloom .container-12 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: 104px;
+  max-width: 1280px;
+  height: fit-content;
+  gap: 24px;
+  padding: 0px 64px;
+}
+
+.beranda-petals-bloom .brand-column {
+  position: relative;
+  grid-row: 1 / 2;
+  grid-column: 1 / 2;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.beranda-petals-bloom .element-lavendora-wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .element-lavendora {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.beranda-petals-bloom .links-column {
+  grid-column: 2 / 3;
+  position: relative;
+  grid-row: 1 / 2;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0px 0px 8px;
+}
+
+.beranda-petals-bloom .text-wrapper-8 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #ab178b;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.beranda-petals-bloom .list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-wrapper-9 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.beranda-petals-bloom .links-column-2 {
+  grid-column: 3 / 4;
+  position: relative;
+  grid-row: 1 / 2;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0px 0px 8px;
+}
+
+.beranda-petals-bloom .social-column {
+  position: relative;
+  grid-row: 1 / 2;
+  grid-column: 4 / 5;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 0px 0px 24px;
+}
+
+.beranda-petals-bloom .container-13 {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px;
+  position: relative;
+  align-self: stretch;
+  flex: 0 0 auto;
+  background-color: #3535344c;
+  border-radius: 9999px;
+}
+
+.beranda-petals-bloom .icon-3 {
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+.beranda-petals-bloom .icon-4 {
+  position: relative;
+  width: 16px;
+  height: 18px;
+}
+
+.beranda-petals-bloom .top-nav-bar {
+  display: flex;
+  flex-direction: column;
+  height: 73px;
+  align-items: flex-start;
+  gap: 10px;
+  top: 57px;
+  background-color: #131313cc;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-color: #50443e33;
+  backdrop-filter: blur(12px) brightness(100%);
+  -webkit-backdrop-filter: blur(12px) brightness(100%);
+  width: 1280px;
+  position: absolute;
+  left: 0;
+}
+
+.beranda-petals-bloom .topnavbar-shadow {
+  height: 100%;
+  top: 0;
+  background-color: #ffffff01;
+  box-shadow:
+    0px 2px 4px -2px #0000001a,
+    0px 4px 6px -1px #0000001a;
+  width: 1280px;
+  position: absolute;
+  left: 0;
+}
+
+.beranda-petals-bloom .container-14 {
+  display: flex;
+  max-width: 1280px;
+  width: 1280px;
+  height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 64px;
+  position: relative;
+}
+
+.beranda-petals-bloom .text-wrapper-10 {
+  margin-top: -1px;
+  font-family: "Playfair Display-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffdbca;
+  font-size: 32px;
+  letter-spacing: -0.8px;
+  line-height: 40px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.beranda-petals-bloom .container-15 {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .link-2 {
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  border-color: #fac9b0;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 0px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-7 {
+  display: flex;
+  align-items: center;
+  margin-top: -2px;
+  font-family: "Manrope-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffdbca;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .link-3 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 0px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .text-8 {
+  display: flex;
+  align-items: center;
+  margin-top: -1px;
+  font-family: "Manrope-Regular", Helvetica;
+  font-weight: 400;
+  color: #d4c3bb;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+  position: relative;
+  width: fit-content;
+}
+
+.beranda-petals-bloom .container-16 {
+  display: inline-flex;
+  align-items: center;
+  gap: 15.99px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .button-4 {
+  flex-direction: column;
+  padding: 8px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.beranda-petals-bloom .icon-5 {
+  position: relative;
+  width: 19.98px;
+  height: 20px;
+}
+/* Inject the original CSS code above */
+
+.beranda-petals-bloom {
+  min-height: 100vh;
+}
+
+.beranda-petals-bloom .main-content,
+.beranda-petals-bloom .footer,
+.beranda-petals-bloom .top-nav-bar,
+.beranda-petals-bloom .topnavbar-shadow,
+.beranda-petals-bloom .container-14 {
+  width: 100%;
+  max-width: 1280px;
+}
+
+.beranda-petals-bloom .button,
+.beranda-petals-bloom .button-2,
+.beranda-petals-bloom .button-3,
+.beranda-petals-bloom .button-4,
+.beranda-petals-bloom .link,
+.beranda-petals-bloom .link-2,
+.beranda-petals-bloom .link-3,
+.beranda-petals-bloom .text-wrapper-10,
+.beranda-petals-bloom .text-wrapper-9 {
+  cursor: pointer;
+}
+
+.beranda-petals-bloom .button,
+.beranda-petals-bloom .button-2,
+.beranda-petals-bloom .button-3,
+.beranda-petals-bloom .button-4 {
+  font: inherit;
+  color: inherit;
+  border: none;
+  background-clip: padding-box;
+}
+
+.beranda-petals-bloom .button:focus-visible,
+.beranda-petals-bloom .button-2:focus-visible,
+.beranda-petals-bloom .button-3:focus-visible,
+.beranda-petals-bloom .button-4:focus-visible,
+.beranda-petals-bloom .link:focus-visible,
+.beranda-petals-bloom .link-2:focus-visible,
+.beranda-petals-bloom .link-3:focus-visible,
+.beranda-petals-bloom .text-wrapper-10:focus-visible,
+.beranda-petals-bloom .text-wrapper-9:focus-visible {
+  outline: 2px solid #fac9b0 !important;
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+.beranda-petals-bloom .link,
+.beranda-petals-bloom .link-2,
+.beranda-petals-bloom .link-3,
+.beranda-petals-bloom .text-wrapper-10,
+.beranda-petals-bloom .text-wrapper-9 {
+  color: inherit;
+}
+
+.beranda-petals-bloom .top-nav-bar {
+  right: 0;
+  margin: 0 auto;
+  z-index: 10;
+}
+
+.beranda-petals-bloom .topnavbar-shadow {
+  width: 100%;
+}
+
+.beranda-petals-bloom .container-14 {
+  min-height: 72px;
+}
+
+.beranda-petals-bloom .container-wrapper,
+.beranda-petals-bloom .container-11,
+.beranda-petals-bloom .container-12 {
+  width: 100%;
+}
+
+.beranda-petals-bloom .container-2,
+.beranda-petals-bloom .div-wrapper {
+  max-width: 100%;
+}
+
+.beranda-petals-bloom .frame {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.beranda-petals-bloom .button-3 {
+  overflow: hidden;
+}
+
+.beranda-petals-bloom .button-shadow {
+  pointer-events: none;
+}
+
+.beranda-petals-bloom .footer {
+  align-self: center;
+}
+
+@media (max-width: 1279px) {
+  .beranda-petals-bloom .main-content,
+  .beranda-petals-bloom .footer,
+  .beranda-petals-bloom .top-nav-bar,
+  .beranda-petals-bloom .container-14 {
+    max-width: 100%;
+  }
+
+  .beranda-petals-bloom .shop-description {
+    width: 100%;
+    max-width: 1152px;
+  }
+}
+
+@media (max-width: 767px) {
+  .beranda-petals-bloom .container-wrapper,
+  .beranda-petals-bloom .container-11,
+  .beranda-petals-bloom .container-12,
+  .beranda-petals-bloom .container-14 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .beranda-petals-bloom .container-15 {
+    gap: 16px;
+  }
+}
+
+:root {
+  --colors-backgrounds-secondary-elevated: rgba(242, 242, 247, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-colors-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-colors-mode="light"] {
+  --colors-backgrounds-secondary-elevated: rgba(242, 242, 247, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-backgrounds-secondary-elevated: rgba(44, 44, 46, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-backgrounds-secondary-elevated: rgba(235, 235, 239, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-backgrounds-secondary-elevated: rgba(54, 54, 56, 1);
+}
+
+:root {
+  --colors-grays-black: rgba(0, 0, 0, 1);
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-colors-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-colors-mode="light"] {
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-backgrounds-primary: rgba(0, 0, 0, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-backgrounds-primary: rgba(0, 0, 0, 1);
+}
+
+:root {
+  --colors-backgrounds-secondary-elevated: rgba(242, 242, 247, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-colors-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-colors-mode="light"] {
+  --colors-backgrounds-secondary-elevated: rgba(242, 242, 247, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-backgrounds-secondary-elevated: rgba(44, 44, 46, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-backgrounds-secondary-elevated: rgba(235, 235, 239, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-backgrounds-secondary-elevated: rgba(54, 54, 56, 1);
+}
+
+:root {
+  --colors-grays-black: rgba(0, 0, 0, 1);
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+  --colors-labels-vibrant-quaternary: rgba(217, 217, 217, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-colors-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-colors-mode="light"] {
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+  --colors-labels-vibrant-quaternary: rgba(217, 217, 217, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-backgrounds-primary: rgba(0, 0, 0, 1);
+  --colors-labels-vibrant-quaternary: rgba(38, 38, 38, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-backgrounds-primary: rgba(255, 255, 255, 1);
+  --colors-labels-vibrant-quaternary: rgba(217, 217, 217, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-backgrounds-primary: rgba(0, 0, 0, 1);
+  --colors-labels-vibrant-quaternary: rgba(38, 38, 38, 1);
+}
